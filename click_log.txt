@@ -88,3 +88,5 @@ Stacktrace:
 [2026-12-04 13:29:07] URL: https://lanch.wasmer.app/ —— 未发现按钮
 [2026-12-04 22:37:55] URL: https://ck2kbbxx8kyqjszqnfofai.streamlit.app/ —— 未发现按钮
 [2026-12-04 22:38:28] URL: https://lanch.wasmer.app/ —— 未发现按钮
+[2026-12-05 08:05:43] URL: https://ck2kbbxx8kyqjszqnfofai.streamlit.app/ —— 未发现按钮
+[2026-12-05 08:06:16] URL: https://lanch.wasmer.app/ —— 未发现按钮
