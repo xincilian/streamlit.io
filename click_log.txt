@@ -82,8 +82,6 @@ Stacktrace:
 #23 0x7f5c75c9cb84 <unknown>
 #24 0x7f5c75d29ecc <unknown>
 
-[2026-12-25 06:33:18] URL: https://ck2kbbxx8kyqjszqnfofai.streamlit.app/ —— 未发现按钮
-[2026-12-25 06:33:51] URL: https://lanch.wasmer.app/ —— 错误：Message: unknown error: net::ERR_CONNECTION_REFUSED
   (Session info: chrome=159.0.8154.58)
 Stacktrace:
 #0 0x55f182dabeaa <unknown>
@@ -126,3 +124,5 @@ Stacktrace:
 [2026-12-26 23:49:19] URL: https://lanch.wasmer.app/ —— 未发现按钮
 [2026-12-27 06:05:36] URL: https://ck2kbbxx8kyqjszqnfofai.streamlit.app/ —— 未发现按钮
 [2026-12-27 06:06:08] URL: https://lanch.wasmer.app/ —— 未发现按钮
+[2026-12-27 17:01:05] URL: https://ck2kbbxx8kyqjszqnfofai.streamlit.app/ —— 未发现按钮
+[2026-12-27 17:01:37] URL: https://lanch.wasmer.app/ —— 未发现按钮
