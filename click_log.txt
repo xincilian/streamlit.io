@@ -112,8 +112,6 @@ Stacktrace:
 #25 0x7f673a0abf2b <unknown>
 #26 0x7f673a13f65c <unknown>
 
-[2026-12-26 16:30:35] URL: https://ck2kbbxx8kyqjszqnfofai.streamlit.app/ —— 未发现按钮
-[2026-12-26 16:31:08] URL: https://lanch.wasmer.app/ —— 未发现按钮
 [2026-12-26 23:48:47] URL: https://ck2kbbxx8kyqjszqnfofai.streamlit.app/ —— 未发现按钮
 [2026-12-26 23:49:19] URL: https://lanch.wasmer.app/ —— 未发现按钮
 [2026-12-27 06:05:36] URL: https://ck2kbbxx8kyqjszqnfofai.streamlit.app/ —— 未发现按钮
@@ -124,3 +122,5 @@ Stacktrace:
 [2026-12-28 00:03:33] URL: https://lanch.wasmer.app/ —— 未发现按钮
 [2026-12-28 07:01:27] URL: https://ck2kbbxx8kyqjszqnfofai.streamlit.app/ —— 未发现按钮
 [2026-12-28 07:02:00] URL: https://lanch.wasmer.app/ —— 未发现按钮
+[2026-12-28 20:56:07] URL: https://ck2kbbxx8kyqjszqnfofai.streamlit.app/ —— 按钮已点击，等待45秒完成
+[2026-12-28 20:57:25] URL: https://lanch.wasmer.app/ —— 未发现按钮
